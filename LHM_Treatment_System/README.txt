@@ -1,15 +1,37 @@
-LH Medical Management System - Assignment 2 code
+# LH Medical Management System – Assignment 2
 
-1. Extract this ZIP file.
-2. Open the extracted LHM_Treatment_System folder in VS Code.
-3. Open the terminal in that folder.
-4. Run: python main.py
+## Project Overview
 
-The project demonstrates:
-- Person inheritance with Patient and Practitioner.
-- Appointment and medical record management.
+This project is a Python-based demonstration of a Medical Management System developed for the Applied Software Engineering module.
+
+The system demonstrates the following concepts:
+
+- Person inheritance using Patient and Practitioner classes.
+- Appointment request and management.
+- Medical record management.
 - Treatment course initiation with validation.
-- Bridge Pattern for hospital and external provider cost calculation.
+- Bridge Design Pattern for hospital and external provider cost calculations.
+- Automated unit testing.
 
-This is an academic demonstration using fictional sample data and illustrative costs.
-OCL constraints and automated tests are planned as the next assignment stages.
+## How to Run the Project
+
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run the following command:
+
+```bash
+python main.py
+```
+
+## Running Automated Tests
+
+Run the following command:
+
+```bash
+python -m unittest test_system.py -v
+```
+
+## Note
+
+This project is an academic demonstration. It uses fictional sample data and illustrative costs. It is not intended for actual medical use.
