@@ -1,6 +1,6 @@
-# LH Medical Management System – Assignment 2
+ LH Medical Management System – Assignment 2
 
-## Project Overview
+Project Overview
 
 This project is a Python-based demonstration of a Medical Management System developed for the Applied Software Engineering module.
 
@@ -13,24 +13,24 @@ The system demonstrates the following concepts:
 - Bridge Design Pattern for hospital and external provider cost calculations.
 - Automated unit testing.
 
-## How to Run the Project
+ How to Run the Project
 
 1. Download or clone the repository.
 2. Open the project folder in VS Code.
 3. Open the terminal.
 4. Run the following command:
 
-```bash
+.................
 python main.py
-```
+................
 
-## Running Automated Tests
+ Running Automated Tests
 
 Run the following command:
 
-```bash
+....................................................
 python -m unittest test_system.py -v
-```
+..................................................
 
 ## Note
 
