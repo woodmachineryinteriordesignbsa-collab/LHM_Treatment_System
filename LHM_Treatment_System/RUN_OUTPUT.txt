@@ -1,0 +1,7 @@
+Appointment request created: Pending
+Practitioner allocated: Dr. Sarah Lee
+Medical history: {'record_id': 'MR001', 'patient_id': 'P001', 'allergies': ['Penicillin'], 'previous_treatments': ['Previous consultation']}
+Estimated cost: AED 1300.0
+Calculation method: HospitalCostCalculation
+Treatment course status: Initiated
+Alternative external provider estimate: AED 1450.0

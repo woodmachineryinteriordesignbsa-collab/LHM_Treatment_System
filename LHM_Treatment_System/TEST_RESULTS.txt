@@ -1,0 +1,29 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_invalid_status_is_rejected (test_system.TestAppointmentRequest.test_invalid_status_is_rejected) ... ok
+test_new_appointment_is_pending (test_system.TestAppointmentRequest.test_new_appointment_is_pending) ... ok
+test_valid_status_update (test_system.TestAppointmentRequest.test_valid_status_update) ... ok
+test_cost_estimate_validation (test_system.TestCostCalculations.test_cost_estimate_validation) ... ok
+test_external_provider_cost_calculation (test_system.TestCostCalculations.test_external_provider_cost_calculation) ... ok
+test_hospital_cost_calculation (test_system.TestCostCalculations.test_hospital_cost_calculation) ... ok
+test_negative_cost_is_rejected (test_system.TestCostCalculations.test_negative_cost_is_rejected) ... ok
+test_course_cannot_start_without_patient_agreement (test_system.TestOCLConstraints.test_course_cannot_start_without_patient_agreement) ... ok
+test_course_cannot_start_without_practitioner (test_system.TestOCLConstraints.test_course_cannot_start_without_practitioner) ... ok
+test_invalid_appointment_status (test_system.TestOCLConstraints.test_invalid_appointment_status) ... ok
+test_patient_appointment_match (test_system.TestOCLConstraints.test_patient_appointment_match) ... ok
+test_valid_appointment_status (test_system.TestOCLConstraints.test_valid_appointment_status) ... ok
+test_complete_treatment_initiation (test_system.TestTreatmentIntegration.test_complete_treatment_initiation) ... ok
+test_patient_disagreement_keeps_course_pending (test_system.TestTreatmentIntegration.test_patient_disagreement_keeps_course_pending) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
